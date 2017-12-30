@@ -1,4 +1,4 @@
-# Wiki for note what I learned
+# Wiki for what I learned, found, and experienced
 
 Categories:
 
