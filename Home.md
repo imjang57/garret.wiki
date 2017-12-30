@@ -1,4 +1,6 @@
-# Wiki for what I learned, found, and experienced
+# Wiki Home
+
+This Wiki stores small snippets about what I learned, found, and experienced.
 
 Categories:
 
