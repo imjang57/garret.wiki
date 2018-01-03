@@ -3,7 +3,7 @@
 directory structure:
 
 ```bash
-.
+<project home>
 ├── build.sbt
 ├── project
 ├── src
