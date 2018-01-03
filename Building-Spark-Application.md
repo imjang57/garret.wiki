@@ -25,6 +25,28 @@ scalaVersion := "2.11.12"
 libraryDependencies += "org.apache.spark" %% "spark-core" % "2.1.0"
 ```
 
+`org.imjang57.spark.Application.scala`:
+
+```scala
+package org.imjang57.spark
+
+import org.apache.spark.{SparkConf, SparkContext}
+
+object Application {
+  def main(args: Array[String]): Unit = {
+    val conf = new SparkConf().setAppName("drowsy streaming").setMaster("local[1]")
+    val sc = new SparkContext(conf)
+
+    val rdd = sc.parallelize(1 to 100)
+    val cnt = rdd.count()
+
+    println("Result : " + cnt)
+
+    sc.stop()
+  }
+}
+```
+
 build:
 
 ```bash
@@ -43,6 +65,12 @@ $ /path/to/spark/home/bin/spark-submit \
   --conf <key>=<value> \
   <application-jar> \
   [application-arguments]
+```
+
+run example code:
+
+```bash
+$ bin/spark-submit --class org.imjang57.spark.Application --master "local[1]" example_2.11-0.1.jar
 ```
 
 # References
