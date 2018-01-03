@@ -1,1 +1,2 @@
-[[Building Spark Application]]
+- [[Building Spark Application]]
+- [[Building Spark Kafka Streaming Application]]
