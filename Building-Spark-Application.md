@@ -47,4 +47,5 @@ $ /path/to/spark/home/bin/spark-submit \
 
 # References
 
+- http://www.scala-sbt.org
 - https://spark.apache.org/docs/latest/submitting-applications.html
