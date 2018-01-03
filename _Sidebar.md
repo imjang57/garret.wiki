@@ -1,4 +1,4 @@
 # Navigation
 
-[[Home]]
-[[Spark]]
+- [[Home]]
+- [[Spark]]
