@@ -17,7 +17,7 @@ Verify password:
 Run Jupyter Notebook with password :
 
 ```bash
-$ jupyter notebook --data-dir='/home/youngho/notebook-data' --NotebookApp.password='sha1:3be7e73635d7:5dacc54dd10cac2582cb8319cc50a897eb2b957d'
+$ jupyter notebook --NotebookApp.password='sha1:3be7e73635d7:5dacc54dd10cac2582cb8319cc50a897eb2b957d'
 ```
 
 Edit config file `~/.jupyter/jupyter_notebook_config.py` :
