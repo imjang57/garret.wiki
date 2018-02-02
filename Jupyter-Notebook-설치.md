@@ -25,3 +25,9 @@ Run Jupyter Notebook :
 ```bash
 $ jupyter notebook
 ```
+
+Run Jupyter Notebook with other data directory :
+
+```bash
+$ jupyter notebook --notebook-dir /home/youngho/notebook-data
+```
