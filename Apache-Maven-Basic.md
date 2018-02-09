@@ -49,6 +49,12 @@ $ mvn package
 $ java -cp target/my-app-1.0-SNAPSHOT.jar com.mycompany.app.App
 ```
 
+만약 아래와 같이 실행한다면 생성된 `jar` 파일이 Maven Local Repository 에 설치되어 다른 프로젝트에서 POM file 에 dependency 를 추가하여 라이브러리로 사용할 수 있다.
+
+```bash
+$ mvn install
+```
+
 ## Maven Phases
 
 Apache Maven 에는 `phase` 단위로 실행되어야 하는 작업이 정의되어 있다. Apache Maven 은 몇 개의 라이프사이클(Lifecycle) `phase` 들을 기본적으로 제공한다.
