@@ -8,6 +8,10 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Jupyter Notebook password 설정하기]]
 - [[Jupyter Notebook 과 virtualenv 같이 활용하기]]
 
+## Python
+
+- [[PIP configuration]]
+
 ## Java
 
 - [[Java Compile and Run]]
