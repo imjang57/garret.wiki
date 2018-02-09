@@ -49,3 +49,55 @@ $ mvn package
 $ java -cp target/my-app-1.0-SNAPSHOT.jar com.mycompany.app.App
 ```
 
+## Maven Phases
+
+Apache Maven 에는 `phase` 단위로 실행되어야 하는 작업이 정의되어 있다. Apache Maven 은 몇 개의 라이프사이클(Lifecycle) `phase` 들을 기본적으로 제공한다.
+
+Maven default lifecycle phases :
+
+- `validate` : validate the project is correct and all necessary information is available
+- `compile` : compile the source code of the project
+- `test` : test the compiled source code using a suitable unit testing framework. These tests should not require the code be packaged or deployed
+- `package` : take the compiled code and package it in its distributable format, such as a JAR.
+- `integration-test` : process and deploy the package if necessary into an environment where integration tests can be run
+- `verify` : run any checks to verify the package is valid and meets quality criteria
+- `install` : install the package into the local repository, for use as a dependency in other projects locally
+- `deploy` : done in an integration or release environment, copies the final package to the remote repository for sharing with other developers and projects.
+
+Two other Maven lifecycles :
+
+- `clean` : cleans up artifacts created by prior builds
+- `site` : generates site documentation for this project
+
+`phase` 는 project type 에 따라서 내부적으로 적절한 `goal` 을 실행한다. `package` phase 의 경우 project type 이 JAR 인 경우 `jar:jar` 라는 `goal` 을 실행하고, project type 이 `WAR` 인 경우 `war:war` 라는 `goal` 을 실행한다.
+
+## Maven Goals
+
+Maven 에서 `goal` 은 실제 수행되는 작업의 단위이다. Maven 은 `phase` 를 사용하여 실행될 수도 있고 `goal` 을 사용하여 실행될 수도 있다.
+
+아래와 같이 실행하면 순서대로 `clean` phase, `dependency:copy-dependencies` goal, `package` phase 를 실행한다.
+
+```bash
+$ mvn clean dependency:copy-dependencies package
+```
+
+내부적으로 `phase` 를 여러 `goal` 들의 모음이다. `jar` 를 패키징하는 경우 각 `phase` 들의 Lifecycle Bindings 는 다음과 같다.
+
+- `clean` : `clean:clean`
+- `process-resources` : `resources:resources`
+- `compile` : `compiler:compile`
+- `process-test-resources` : `resources:testResources`
+- `test-compile` : `compiler:testCompile`
+- `test` : `surefire:test`
+- `package` : `jar:jar`
+- `install` : `install:install`
+- `deploy` : `deploy:deploy`
+
+# References
+
+- [Apache Maven](http://maven.apache.org)
+- [Maven in 5 Minutes](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+- [Maven Getting Started Guide](http://maven.apache.org/guides/getting-started/index.html)
+- [Introduction to the Build Lifecycle](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
+
+
