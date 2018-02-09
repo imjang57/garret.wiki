@@ -1,7 +1,12 @@
 # Apache Maven POM file example and plugins
 
-- POM : Project Object Model
-- http://maven.apache.org/pom.html
+POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 를 관리하기 위해 프로젝트 정보, 의존성 정보, Maven 플러그인 정보, 기타 속성 값 등의 정보들을 모두 `pom.xml` 파일에 저장한다. `pom.xml` 파일은 Project Root 에 위치해야 한다.
+
+## POM file
+
+- POM Reference : http://maven.apache.org/pom.html
+
+`pom.xml` :
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -116,3 +121,46 @@
   </build>
 </project>
 ```
+
+## Apache Maven Plugins
+
+- `maven-jar-plugin` : http://maven.apache.org/plugins/maven-jar-plugin
+- `maven-dependency-plugin` : http://maven.apache.org/plugins/maven-dependency-plugin
+- `maven-assembly-plugin` : http://maven.apache.org/plugins/maven-assembly-plugin
+- `maven-compiler-plugin` : http://maven.apache.org/plugins/maven-compiler-plugin
+- `maven-javadoc-plugin` : https://maven.apache.org/plugins/maven-javadoc-plugin
+
+참고로, `maven-dependency-plugin` 을 사용할 경우 `mvn dependency:tree` 명령을 실행하여 프로젝트의 종속성을 확인할 수 있다. 이를 통해 중복되는 종속성을 exclude 처리할 수 있다.
+
+## JavaDoc plugin
+
+Plugin Configuration :
+
+```xml
+<build>
+  <plugins>
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-javadoc-plugin</artifactId>
+      <version>2.9.1</version>
+      <configuration>
+        <outputDirectory>${project.build.directory}/apidocs</outputDirectory>
+        <show>private</show>
+        <nohelp>true</nohelp>
+        <excludePackageNames>com.mycompany.myapp.package1.*:com.mycompany.myapp.package2:*.util.*</excludePackageNames>
+      </configuration>
+    </plugin>
+  </plugins>
+</build>
+```
+
+Plugin execute command :
+
+- `mvn javadoc:javadoc`
+- `mvn javadoc:jar`
+- `mvn javadoc:aggregate`
+- `mvn javadoc:aggregate-jar`
+- `mvn javadoc:test-javadoc`
+- `mvn javadoc:test-jar`
+- `mvn javadoc:test-aggregate`
+- `mvn javadoc:test-aggregate-jar`
