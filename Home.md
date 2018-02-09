@@ -15,3 +15,4 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Apache Maven Basic]]
 - [[Apache Maven POM file example and plugins]]
 - [[Apache Maven Multi-project POM file example]]
+- [[Apache Maven Spark Scala POM file example]]
