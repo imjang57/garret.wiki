@@ -23,9 +23,6 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
 
   <properties>
     <mainClassName>com.imjang57.application.App</mainClassName>
-    <java.version>1.8</java.version>
-    <maven.compiler.source>$java.version</maven.compiler.source>
-    <maven.compiler.target>$java.version</maven.compiler.target>
     <encoding>UTF-8</encoding>
     <junit.version>4.12</junit.version>
     <lib.dir>lib</lib.dir>
