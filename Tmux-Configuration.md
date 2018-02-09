@@ -1,5 +1,7 @@
 # Tmux Configuration
 
+`~/.tmux.conf` :
+
 ```
 setw -g mode-keys vi
 set -g status-keys vi
