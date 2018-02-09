@@ -11,7 +11,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Java
 
 - [[Java Compile and Run]]
+- [[Generate Executable Jar]]
 - [[Apache Maven Basic]]
-- [[Apache Maven POM file example]]
-- [[Apache Maven Plugins]]
+- [[Apache Maven POM file example and plugins]]
 - [[Apache Maven Multi-project POM file example]]
