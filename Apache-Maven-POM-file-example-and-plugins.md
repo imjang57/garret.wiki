@@ -113,7 +113,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
           <target>1.8</target>
           <verbose>true</verbose>
         </configuration>
-      </plugin>      
+      </plugin>
     </plugins>
   </build>
 </project>
