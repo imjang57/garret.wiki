@@ -10,4 +10,4 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 ## Apache Maven
 
-- [[POM example]]
+- [[Apache Maven POM file example]]
