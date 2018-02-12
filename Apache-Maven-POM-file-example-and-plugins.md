@@ -46,7 +46,6 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
         <artifactId>maven-jar-plugin</artifactId>
         <version>3.0.2</version>
         <configuration>
-          <fileName>${jar.name}</fileName>
           <!-- directory where jar files will be copied -->
           <outputDirectory>${project.build.directory}</outputDirectory>
           <archive>
