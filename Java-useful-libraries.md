@@ -12,6 +12,8 @@
 - jackson
     - https://github.com/FasterXML/jackson
     - JSON library
+    - https://github.com/FasterXML/jackson-docs
+    - https://github.com/FasterXML/jackson-databind/
 - lombok
     - https://github.com/rzwitserloot/lombok
     - java library that automatically plugs into your editor and build tools, spicing up your java
