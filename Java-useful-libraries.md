@@ -15,6 +15,7 @@
 - lombok
     - https://github.com/rzwitserloot/lombok
     - java library that automatically plugs into your editor and build tools, spicing up your java
+    - http://jnb.ociweb.com/jnb/jnbJan2010.html
 - Gson
     - https://github.com/google/gson
     - Googls JSON library
