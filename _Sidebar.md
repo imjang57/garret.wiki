@@ -4,4 +4,4 @@
 - [[Linux]]
 - [[Docker]]
 - [[Spark]]
-- [[Solutions]]
+- [[ETC]]
