@@ -25,7 +25,7 @@ JVM:          1.8.0_65 (Oracle Corporation 25.65-b01)
 OS:           Mac OS X 10.13.2 x86_64
 ```
 
-Run gradle command for checking installation :
+Run gradle command and print short help page for checking installation :
 
 ```bash
 $ gradle
