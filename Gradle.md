@@ -298,6 +298,9 @@ BUILD SUCCESSFUL in 10s
 Gradle build script 인 `build.gradle` 파일 예제 :
 
 ```groovy
+description = "A Test Gradle project"
+version = "0.0.1"
+
 apply plugin: 'java'
 apply plugin: 'eclipse'
 apply plugin: 'idea'
@@ -311,7 +314,12 @@ repositories {
 
 jar {
     baseName = 'gradle-test'
-    version =  '0.0.1'
+    version = project.version
+    manifest {
+        attributes('Manifest-Version': 1.0,
+                   'Implementation-Title': project.name,
+                   'Implementation-Version': project.version)
+    }
 }
 
 sourceCompatibility = 1.8
@@ -331,3 +339,4 @@ task wrapper(type: Wrapper) {
 
 - [Gradle Home](https://gradle.org)
 - [Gradle Documentation](https://docs.gradle.org)
+- [Gradle samples](https://github.com/gradle/gradle/tree/master/subprojects/docs/src/samples)
