@@ -37,7 +37,12 @@ Generate jar file :
 
 ```bash
 $ javac org.imjang.MyMainClass.java
-$ jar cfm myjar.jar manifest.md org
+$ jar cvfm myjar.jar manifest.md org
+Manifest를 추가함
+추가하는 중: org/(입력 = 0) (출력 = 0)(0%를 저장함)
+추가하는 중: org/imjang/(입력 = 0) (출력 = 0)(0%를 저장함)
+추가하는 중: org/imjang/MyMainClass.class(입력 = 438) (출력 = 299)(31%를 감소함)
+추가하는 중: org/imjang/MyMainClass.java(입력 = 148) (출력 = 122)(17%를 감소함)
 ```
 
 Execute jar :
