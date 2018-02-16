@@ -160,3 +160,8 @@ Plugin execute command :
 - `mvn javadoc:test-jar`
 - `mvn javadoc:test-aggregate`
 - `mvn javadoc:test-aggregate-jar`
+
+# References
+
+- [POM Reference](http://maven.apache.org/pom.html)
+- [Maven Plugins](http://maven.apache.org/plugins)
