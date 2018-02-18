@@ -333,6 +333,33 @@ dependencies {
 task wrapper(type: Wrapper) {
     gradleVersion = '2.3'
 }
+
+task copyDocs(type: Copy) {
+    from 'src/main/doc'
+    into 'build/target/doc'
+}
+
+//for including in the copy task
+def dataContent = copySpec {
+    from 'src/data'
+    include '*.data'
+}
+
+task initConfig(type: Copy) {
+    from('src/main/config') {
+        include '**/*.properties'
+        include '**/*.xml'
+    }
+    from('src/main/config') {
+        exclude '**/*.properties', '**/*.xml'
+    }
+    into 'build/target/config'
+    exclude '**/*.bak'
+
+    includeEmptyDirs = false
+
+    with dataContent
+}
 ```
 
 # References
@@ -340,3 +367,4 @@ task wrapper(type: Wrapper) {
 - [Gradle Home](https://gradle.org)
 - [Gradle Documentation](https://docs.gradle.org)
 - [Gradle samples](https://github.com/gradle/gradle/tree/master/subprojects/docs/src/samples)
+- [Gradle Documentation - Copy task](https://docs.gradle.org/current/dsl/org.gradle.api.tasks.Copy.html)
