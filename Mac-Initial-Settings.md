@@ -114,7 +114,7 @@ Homebrew는 Mac에서 패키지 설치와 관리를 쉽게 해주는 도구이�
 
 ```bash
 $ brew install git neovim python3 zsh fzf node wget httpie 
-$ brew cask install iterm2 sublime-text visual-studio-code java slack docker postman
+$ brew cask install iterm2 sublime-text visual-studio-code java slack docker postman freemind
 $ brew install maven gradle
 $ brew cask install intellij-idea-ce
 $ brew cask install google-chrome iina appcleaner
