@@ -31,3 +31,8 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Mac
 
 - [[Mac Initial Settings]]
+
+## Linux
+
+- [[SSH no matching key exchange method found Error]]
+- [[Tmux Configuration]]
