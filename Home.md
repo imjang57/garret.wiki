@@ -27,3 +27,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Git
 
 - [[Git configuration]]
+
+## Mac
+
+- [[Mac Initial Settings]]
