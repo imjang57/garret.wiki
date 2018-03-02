@@ -1,6 +1,6 @@
 # Apache Maven Tips
 
-Apache Maven 사용에 도움이 되는 팁들의 모음이다.
+Apache Maven 사용에 도움이 되는 정보들의 모음이다.
 
 ## Apache Maven 에서 제공하는 Dependency Scope
 
