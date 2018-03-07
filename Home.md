@@ -41,4 +41,4 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 ## Tools
 
-- [[httpie-command-line-http-client]
+- [[httpie-command-line-http-client]]
