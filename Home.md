@@ -32,7 +32,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Mac
 
 - [[Mac Initial Settings]]
-- [Mac Finder 에서 숨김파일 보기](Show hidden files in Mac Finder)
+- [[Show hidden files in Mac Finder]]
 
 ## Linux
 
