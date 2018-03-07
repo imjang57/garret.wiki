@@ -38,3 +38,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[SSH no matching key exchange method found Error]]
 - [[SSH enter password automatically using sshpass]]
 - [[Tmux Configuration]]
+
+## Tools
+
+- [[httpie-command-line-http-client]
