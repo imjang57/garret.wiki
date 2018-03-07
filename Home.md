@@ -32,6 +32,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Mac
 
 - [[Mac Initial Settings]]
+- [[Show hidden files in Mac Finder]]
 
 ## Linux
 
