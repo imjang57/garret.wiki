@@ -71,7 +71,7 @@ mongos> db.getCollectionInfos()
         },
         "info" : {
             "readOnly" : false,
-            "uuid" : UUID("f4c5d042-65ac-4fbd-8d41-8a5bd218cb3f")
+            "uuid" : UUID("vmek827c-vj339-dlvd-0db1-8a5bd28d9b0w")
         },
         "idIndex" : {
             "v" : 2,
