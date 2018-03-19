@@ -95,3 +95,20 @@ mongos> db.mycollection01.find({"mykey": "mykeyvalue"})
 mongos> it
 ...
 ```
+
+# MongoDB Docker
+
+MongoDB :
+
+```
+docker run --name mongodb -p 27017:27017 -d mongo:3.6
+docker exec -it ongodb mongo
+```
+
+MongoDB Data Directory : `-v /my/own/datadir:/data/db`
+
+MongoDB Web :
+
+```
+docker run --name mongodb-web --link mongodb:mongo -p 28080:8081 -d mongo-express
+```
