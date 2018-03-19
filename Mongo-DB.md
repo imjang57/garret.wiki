@@ -88,11 +88,10 @@ mongos> db.getCollectionInfos()
 find :
 
 ```
-mongos> db.road_info.find()
+mongos> db.mycollection01.find()
 ...
-mongos> db.road_info.find({"mykey": "mykeyvalue"})
+mongos> db.mycollection01.find({"mykey": "mykeyvalue"})
 ...
 mongos> it
 ...
 ```
-
