@@ -31,3 +31,16 @@
 - Serialization : `transient`
 - Reserved words for literal values : `true`, `false`, `null`
 - Assert : `assert`
+
+# Java Articles
+
+- [[Java Compile and Run]]
+- [[Generate Executable Jar]]
+- [[Javadoc]]
+- [[Apache Maven Basic]]
+- [[Apache Maven POM file example and plugins]]
+- [[Apache Maven Multi-project POM file example]]
+- [[Apache Maven Spark Scala POM file example]]
+- [[Apache Maven Tips]]
+- [[Gradle]]
+- [[Java useful libraries]]
