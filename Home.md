@@ -14,6 +14,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 ## Java
 
+- [[Java Programming Language]]
 - [[Java Compile and Run]]
 - [[Generate Executable Jar]]
 - [[Javadoc]]
