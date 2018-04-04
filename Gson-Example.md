@@ -1,5 +1,7 @@
 # Gson Example
 
+`pom.xml` :
+
 ```xml
     <dependencies>
         <!--  Gson: Java to Json conversion -->
@@ -27,6 +29,8 @@
     </build>
 ```
 
+`src/main/java/imjang57/test/gon/GsonTest.java` :
+
 ```java
 package imjang57.test.gson;
 
@@ -36,7 +40,7 @@ import com.google.gson.JsonParser;
 
 import java.util.Map;
 
-public class App {
+public class GsonTest {
     public static void main(String[] args) {
         String jsonStr = "{" +
                 "\"strKey01\":\"strValue01\"," +
