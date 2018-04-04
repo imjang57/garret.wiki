@@ -29,7 +29,7 @@
     </build>
 ```
 
-`src/main/java/imjang57/test/gon/GsonTest.java` :
+`src/main/java/imjang57/test/gson/GsonTest.java` :
 
 ```java
 package imjang57.test.gson;
