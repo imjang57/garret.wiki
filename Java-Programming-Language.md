@@ -37,3 +37,4 @@
 - [[Java Compile and Run]]
 - [[Generate Executable Jar]]
 - [[Javadoc]]
+- [[Java Enum Example]]
