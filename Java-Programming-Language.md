@@ -38,3 +38,4 @@
 - [[Generate Executable Jar]]
 - [[Javadoc]]
 - [[Java Enum Example]]
+- [[Custom Exception Example]]
