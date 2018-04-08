@@ -96,6 +96,32 @@ mongos> it
 ...
 ```
 
+## Username and Password Authentication
+
+Create user :
+
+```
+> use reporting
+> db.createUser(
+  {
+    user: "reportsUser",
+    pwd: "12345678",
+    roles: [
+       { role: "read", db: "reporting" },
+       { role: "read", db: "products" },
+       { role: "read", db: "sales" },
+       { role: "readWrite", db: "accounts" }
+    ]
+  }
+)
+```
+
+Refer :
+
+- [MongoDB Add Users](https://docs.mongodb.com/manual/tutorial/create-users)
+- [MongoDB Role-Based Access Control](https://docs.mongodb.com/manual/core/authorization)
+- [MongoDB Change Password](https://docs.mongodb.com/manual/reference/method/db.changeUserPassword)
+
 ## MongoDB Dump
 
 ```
