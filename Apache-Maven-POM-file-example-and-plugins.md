@@ -25,7 +25,10 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
     <mainClassName>com.imjang57.application.App</mainClassName>
     <encoding>UTF-8</encoding>
     <junit.version>4.12</junit.version>
+    <output.dir>output</output.dir>
+    <conf.dir>config</conf.dir>
     <lib.dir>lib</lib.dir>
+    <bin.dir>bin</bin.dir>
     <assembly.dir>assembly</assembly.dir>
   </properties>
 
@@ -48,7 +51,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
         <version>3.0.2</version>
         <configuration>
           <!-- directory where jar files will be copied -->
-          <outputDirectory>${project.build.directory}</outputDirectory>
+          <outputDirectory>${project.build.directory}/${output.dir}</outputDirectory>
           <archive>
             <manifest>
               <!-- class which has public static void main() -->
@@ -74,7 +77,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
               <goal>copy-dependencies</goal>
             </goals>
             <configuration>
-              <outputDirectory>${project.build.directory}/${lib.dir}</outputDirectory>
+              <outputDirectory>${project.build.directory}/${output.dir}/${lib.dir}</outputDirectory>
             </configuration>
           </execution>
         </executions>
@@ -84,7 +87,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
         <artifactId>maven-assembly-plugin</artifactId>
         <version>3.1.0</version>
         <configuration>
-          <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
+          <outputDirectory>${project.build.directory}/${output.dir}/${assembly.dir}</outputDirectory>
           <descriptorRefs>
             <descriptorRef>jar-with-dependencies</descriptorRef>
           </descriptorRefs>
@@ -140,7 +143,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
               <goal>copy scripts</goal>
             </goals>
             <configuration>
-              <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
+              <outputDirectory>${project.build.directory}/${output.dir}/${bin.dir}</outputDirectory>
               <resources>
                 <resource>
                   <directory>src/main/resources/script</directory>
@@ -156,7 +159,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
               <goal>copy-resources</goal>
             </goals>
             <configuration>
-              <outputDirectory>${project.build.directory}/${assembly.dir}/conf</outputDirectory>
+              <outputDirectory>${project.build.directory}/${output.dir}/${conf.dir}/</outputDirectory>
               <resources>
                 <resource>
                   <directory>src/main/resources</directory>
