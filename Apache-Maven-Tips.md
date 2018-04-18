@@ -74,6 +74,10 @@ $ `mvn dependency:tree`
 
 ## Resource filtering
 
+[Apache Maven Resources Plugin](http://maven.apache.org/plugins/maven-resources-plugin) 사용하면 리소스의 특정 파일을 jar 에 포함시키고, 설정 파일 등은 필요한 파일들은 외부에 복하할 수 있다.
+
+Assembly jar 가 생성되는 위치를 `${project.build.directory}/${assembly.dir}` 라고 하면, 아래와 같이 플러그인을 사용하면 jar 가 생성된 위치에 `src/main/resources/script` 내부의 파일들은 jar 에 포함되지 않고 jar 와 같은 위치에 복사된다.
+
 ```xml
 <build>
     <plugins>
