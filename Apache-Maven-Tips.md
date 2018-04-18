@@ -75,33 +75,48 @@ $ `mvn dependency:tree`
 ## Resource filtering
 
 ```xml
-<build> 
-    <resources>
-        <resource> 
-            <filtering>true</filtering> 
-            <directory>${project.basedir}/src/main/resources/tmp</directory> 
-        </resource>
-        <resource> 
-            <filtering>true</filtering> 
-            <directory>${project.basedir}/src/main/resources</directory> 
-            <includes>
-                <include>*.xml</include> 
-            </includes>
-            <excludes>
-                <exclude>*.properties</exclude> 
-            </excludes>
-        </resource>
-    </resources> 
+<build>
     <plugins>
-        <plugin> 
-            <groupId>org.apache.maven.plugins</groupId> 
-            <artifactId>maven-resources-plugin</artifactId> 
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-resources-plugin</artifactId>
+            <version>3.0.2</version>
             <configuration>
-                <encoding>UTF-8</encoding> 
+                <encoding>UTF-8</encoding>
+                <resources>
+                    <resource>
+                        <directory>src/main/resources</directory>
+                        <!--<filtering>true</filtering>-->
+                        <excludes>
+                            <exclude>script/*</exclude>
+                        </excludes>
+                    </resource>
+                </resources>
             </configuration>
-        </plugin> 
+            <executions>
+                <execution>
+                    <id>copy-resources</id>
+                    <!-- here the phase you need -->
+                    <phase>package</phase>
+                    <goals>
+                        <goal>copy-resources</goal>
+                    </goals>
+                    <configuration>
+                        <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
+                        <resources>
+                            <resource>
+                                <directory>src/main/resources</directory>
+                            </resource>
+                            <resource>
+                                <directory>src/main/resources/script</directory>
+                            </resource>
+                        </resources>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
     </plugins>
-</build> 
+</build>
 ```
 
 
