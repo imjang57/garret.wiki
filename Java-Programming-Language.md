@@ -39,3 +39,7 @@
 - [[Javadoc]]
 - [[Java Enum Example]]
 - [[Custom Exception Example]]
+
+# Advanced
+
+- [[2 Ways to run Java program packaged into jar archive]]
