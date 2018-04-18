@@ -26,6 +26,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
     <encoding>UTF-8</encoding>
     <junit.version>4.12</junit.version>
     <lib.dir>lib</lib.dir>
+    <assembly.dir>assembly</assembly.dir>
   </properties>
 
   <dependencies>
@@ -83,6 +84,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
         <artifactId>maven-assembly-plugin</artifactId>
         <version>3.1.0</version>
         <configuration>
+          <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
           <descriptorRefs>
             <descriptorRef>jar-with-dependencies</descriptorRef>
           </descriptorRefs>
@@ -113,6 +115,44 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
           <verbose>true</verbose>
         </configuration>
       </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>3.0.2</version>
+        <configuration>
+          <encoding>UTF-8</encoding>
+          <resources>
+            <resource>
+              <directory>src/main/resources</directory>
+              <!--<filtering>true</filtering>-->
+              <excludes>
+                <exclude>script/*</exclude>
+              </excludes>
+            </resource>
+        </resources>
+      </configuration>
+      <executions>
+        <execution>
+          <id>copy-resources</id>
+          <!-- here the phase you need -->
+          <phase>package</phase>
+          <goals>
+            <goal>copy-resources</goal>
+          </goals>
+          <configuration>
+            <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
+            <resources>
+              <resource>
+                <directory>src/main/resources</directory>
+              </resource>
+              <resource>
+                <directory>src/main/resources/script</directory>
+              </resource>
+            </resources>
+          </configuration>
+        </execution>
+      </executions>
+    </plugin>
     </plugins>
   </build>
 </project>
@@ -125,6 +165,7 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
 - `maven-assembly-plugin` : http://maven.apache.org/plugins/maven-assembly-plugin
 - `maven-compiler-plugin` : http://maven.apache.org/plugins/maven-compiler-plugin
 - `maven-javadoc-plugin` : https://maven.apache.org/plugins/maven-javadoc-plugin
+- `maven-resources-plugin` : http://maven.apache.org/plugins/maven-resources-plugin
 
 참고로, `maven-dependency-plugin` 을 사용할 경우 `mvn dependency:tree` 명령을 실행하여 프로젝트의 종속성을 확인할 수 있다. 이를 통해 중복되는 종속성을 exclude 처리할 수 있다.
 
