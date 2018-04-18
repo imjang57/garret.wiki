@@ -137,16 +137,29 @@ POM 은 Project Object Model 을 의미한다. Apache Maven 에서 Java Project 
             <!-- here the phase you need -->
             <phase>package</phase>
             <goals>
-              <goal>copy-resources</goal>
+              <goal>copy scripts</goal>
             </goals>
             <configuration>
               <outputDirectory>${project.build.directory}/${assembly.dir}</outputDirectory>
               <resources>
                 <resource>
-                  <directory>src/main/resources</directory>
-                </resource>
-                <resource>
                   <directory>src/main/resources/script</directory>
+                </resource>
+              </resources>
+            </configuration>
+          </execution>
+          <execution>
+            <id>copy configuration files</id>
+            <!-- here the phase you need -->
+            <phase>package</phase>
+            <goals>
+              <goal>copy-resources</goal>
+            </goals>
+            <configuration>
+              <outputDirectory>${project.build.directory}/${assembly.dir}/conf</outputDirectory>
+              <resources>
+                <resource>
+                  <directory>src/main/resources</directory>
                 </resource>
               </resources>
             </configuration>
