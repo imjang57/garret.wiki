@@ -4,8 +4,8 @@
 
 Run mongo shell :
 
-```
-> bin/mongo --host localhost --port 27011
+```bash
+$ bin/mongo --host localhost --port 27011
 MongoDB shell version v3.6.2
 connecting to: mongodb://localhost:27011/
 MongoDB server version: 3.6.2
@@ -14,45 +14,80 @@ Server has startup warnings:
 2018-01-31T17:54:12.021+0900 I CONTROL  [main] ** WARNING: Access control is not enabled for the database.
 2018-01-31T17:54:12.021+0900 I CONTROL  [main] **          Read and write access to data and configuration is unrestricted.
 2018-01-31T17:54:12.021+0900 I CONTROL  [main]
-mongos>
+>
 ```
 
 show databases :
 
 ```
-mongos> db
+> db
 test
-mongos> show dbs
+> show dbs
 admin   0.000GB
 config  0.002GB
 test    0.000GB
 mydb    0.434GB
 ```
 
-select database
+select database :
 
 ```
-mongos> use mydb
+> use mydb
 switched to db mydb
+```
+
+insert documents and create `inventory` collection if not exists (MongoDB also creates the database when you first store data) :
+
+```
+> db.inventory.insertMany([
+   // MongoDB adds the _id field with an ObjectId if _id is not present
+   { item: "journal", qty: 25, status: "A",
+       size: { h: 14, w: 21, uom: "cm" }, tags: [ "blank", "red" ] },
+   { item: "notebook", qty: 50, status: "A",
+       size: { h: 8.5, w: 11, uom: "in" }, tags: [ "red", "blank" ] },
+   { item: "paper", qty: 100, status: "D",
+       size: { h: 8.5, w: 11, uom: "in" }, tags: [ "red", "blank", "plain" ] },
+   { item: "planner", qty: 75, status: "D",
+       size: { h: 22.85, w: 30, uom: "cm" }, tags: [ "blank", "red" ] },
+   { item: "postcard", qty: 45, status: "A",
+       size: { h: 10, w: 15.25, uom: "cm" }, tags: [ "blue" ] }
+]);
+{
+    "acknowledged" : true,
+    "insertedIds" : [
+        ObjectId("5ad85045372b4504b0a1c46f"),
+        ObjectId("5ad85045372b4504b0a1c470"),
+        ObjectId("5ad85045372b4504b0a1c471"),
+        ObjectId("5ad85045372b4504b0a1c472"),
+        ObjectId("5ad85045372b4504b0a1c473")
+    ]
+}
+> db.inventory.insertOne(
+    { item: "diary", qty: 22, status: "A",
+       size: { h: 14, w: 21, uom: "cm" }, tags: [ "blank", "red" ] }
+);
+{
+    "acknowledged" : true,
+    "insertedId" : ObjectId("5ad851e2372b4504b0a1c474")
+}
 ```
 
 show collections :
 
 ```
-mongos> show collections;
-mycollection01
-mycollection02
-mongos> db.getCollectionInfos()
+> show collections;
+inventory
+> db.getCollectionInfos()
 [
     {
-        "name" : "mycollection01",
+        "name" : "inventory",
         "type" : "collection",
         "options" : {
 
         },
         "info" : {
             "readOnly" : false,
-            "uuid" : UUID("f4c5d042-65ac-4fbd-8d41-8a5bd218cb3f")
+            "uuid" : UUID("02530eca-aafe-48e2-be2b-971f19167512")
         },
         "idIndex" : {
             "v" : 2,
@@ -60,39 +95,26 @@ mongos> db.getCollectionInfos()
                 "_id" : 1
             },
             "name" : "_id_",
-            "ns" : "mydb.mycollection01"
-        }
-    },
-    {
-        "name" : "mycollection02",
-        "type" : "collection",
-        "options" : {
-
-        },
-        "info" : {
-            "readOnly" : false,
-            "uuid" : UUID("vmek827c-vj339-dlvd-0db1-8a5bd28d9b0w")
-        },
-        "idIndex" : {
-            "v" : 2,
-            "key" : {
-                "_id" : 1
-            },
-            "name" : "_id_",
-            "ns" : "mydb.mycollection02"
+            "ns" : "test.inventory"
         }
     }
 ]
+> db.getCollection("inventory")
+test.inventory
 ```
 
 find :
 
 ```
-mongos> db.mycollection01.find()
+> db.inventory.find()
 ...
-mongos> db.mycollection01.find({"mykey": "mykeyvalue"})
+> db.getCollection("inventory").find()
 ...
-mongos> it
+> db.inventory.find( { status: "D" } )
+...
+> it
+...
+> db.inventory.find().pretty()
 ...
 ```
 
@@ -101,13 +123,12 @@ mongos> it
 Create user :
 
 ```
-> use reporting
 > db.createUser(
   {
-    user: "reportsUser",
+    user: "myusername",
     pwd: "12345678",
     roles: [
-       { role: "read", db: "reporting" },
+       { role: "read", db: "inventory" },
        { role: "read", db: "products" },
        { role: "read", db: "sales" },
        { role: "readWrite", db: "accounts" }
@@ -149,3 +170,8 @@ docker run --name mongodb-web --link mongodb:mongo -p 28080:8081 -d mongo-expres
 ## Miscellaneous
 
 - [[pymongo]]
+
+# References
+
+- https://docs.mongodb.com
+- https://docs.mongodb.com/manual/introduction
