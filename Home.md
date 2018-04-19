@@ -26,6 +26,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Bash
 
 - [[Bash script to run Java program]]
+- [[Bash script for Pattern Match in file]]
 
 ## Git
 
