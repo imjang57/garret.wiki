@@ -23,6 +23,10 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Gradle]]
 - [[Java useful libraries]]
 
+## Bash
+
+- [[Bash script to run Java program]]
+
 ## Git
 
 - [[Git configuration]]
