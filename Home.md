@@ -27,6 +27,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 - [[Bash script to run Java program]]
 - [[Bash script for Pattern Match in file]]
+- [[Bash script to prompt user with yes or no]]
 
 ## Git
 
