@@ -13,7 +13,7 @@ Keyboard notation examples :
 - locale 설정 때문에 오류가 발생하는 걸 방지
 - 영어 에러가 구글검색이 잘됨
 
-보안 설정 :
+Security :
 
 - `Security & Privacy` > `General` > `Require password` : select `immediately`
 - `Security & Privacy` > `General` > `Show a message when the screen is locked` : input phone number, name, etc
@@ -73,6 +73,7 @@ Siri :
 - `General` > `New Finder windows show` : your home directory
 - `Advanced` > `Show all filename extensions` : Enable
 - `Sidebar` > `Favorites` > check your home directory and others you want to add sidebar
+- Secondary Click (Context menu) in Finder window > `Show View Options` > `Sort By` > select `Snap to Grid` > Click `Use as Defaults` Button
 
 ## Install Magnet
 
