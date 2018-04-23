@@ -60,6 +60,14 @@ Dock :
 
 - `Dock` > scroll `Size` to resize dock
 
+Spotlight :
+
+- `Spotlight` > `Search Results` > uncheck unneccessary search results
+
+Siri :
+
+- `Siri` > uncheck `Enable Ask Siri`
+
 ## Finder Preferences
 
 - `General` > `New Finder windows show` : your home directory
@@ -113,11 +121,11 @@ Homebrew는 Mac에서 패키지 설치와 관리를 쉽게 해주는 도구이�
 ## Install packages
 
 ```bash
-$ brew install git neovim python3 zsh fzf node wget httpie 
-$ brew cask install iterm2 sublime-text visual-studio-code java slack docker postman freemind
-$ brew install maven gradle
-$ brew cask install intellij-idea-ce
-$ brew cask install google-chrome iina appcleaner
+$ brew install git neovim python3 fzf node wget httpie
+$ brew cask install iterm2 google-chrome slack docker postman iina freemind
+$ brew cask install sublime-text visual-studio-code java
+$ brew install maven gradle plantuml
+$ brew cask install intellij-idea-ce android-studio
 ```
 
 ## 맥북 터치바 모델일 경우
