@@ -38,6 +38,10 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Mac Initial Settings]]
 - [[Show hidden files in Mac Finder]]
 
+## IDEA
+
+- [[IntelliJ IDEA Initial Settings]]
+
 ## Linux
 
 - [[SSH no matching key exchange method found Error]]
