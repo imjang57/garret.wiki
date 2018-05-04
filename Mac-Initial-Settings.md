@@ -59,6 +59,7 @@ Sound :
 Dock :
 
 - `Dock` > scroll `Size` to resize dock
+- `Dock` > check `Automatically hide and show Dock`
 
 Spotlight :
 
