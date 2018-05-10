@@ -150,6 +150,28 @@ mongodump -d <database_name> -o <directory_backup>
 mongorestore -d <database_name> <directory_backup>
 ```
 
+## Aggregation
+
+documentation :
+
+- https://docs.mongodb.com/manual/aggregation/
+- https://docs.mongodb.com/manual/reference/operator/aggregation-pipeline/
+- https://docs.mongodb.com/manual/reference/operator/aggregation/
+
+```
+db.road_info.aggregate([
+    {
+        $group : {
+            _id: null,
+            avgLen : { $avg : "$length" },
+            devLen : { $stdDevPop : "$length" },
+            maxLen : { $max : "$length" },
+            minLen : { $min : "$length" }
+        }
+    }
+])
+```
+
 ## MongoDB Docker
 
 MongoDB :
