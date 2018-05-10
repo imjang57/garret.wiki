@@ -159,7 +159,7 @@ documentation :
 - https://docs.mongodb.com/manual/reference/operator/aggregation/
 
 ```
-db.road_info.aggregate([
+db.inventory.aggregate([
     {
         $group : {
             _id: null,
