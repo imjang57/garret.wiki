@@ -163,6 +163,7 @@ db.inventory.aggregate([
     {
         $group : {
             _id: null,
+            count : { $sum : 1 },
             avgLen : { $avg : "$length" },
             devLen : { $stdDevPop : "$length" },
             maxLen : { $max : "$length" },
