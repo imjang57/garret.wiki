@@ -51,4 +51,5 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 ## Tools
 
+- [[fzf]]
 - [[httpie-command-line-http-client]]
