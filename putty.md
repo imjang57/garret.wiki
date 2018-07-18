@@ -23,4 +23,5 @@ putty.exe -load <saved session name> -l <username> -pw <password>
 
 1. Run `PuTTY`
 2. Go to `Configuration` > `Session` > `Logging` > `Session logging`
-3. check `Printable output` and specify `Log file name` (ex : `C:\Users\imjang\workspace\putty-log\putty-&Y-&M-&D-&T-&H-&P.log`)
+3. check `Printable output`
+4. `Log file name` (ex : `C:\Users\imjang\workspace\putty-log\putty-&Y-&M-&D-&T-&H-&P.log`)
