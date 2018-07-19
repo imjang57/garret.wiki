@@ -137,6 +137,13 @@ Create user :
 )
 ```
 
+Access MongoDB :
+
+```
+bin/mongo --host db03 --port 27011 --username myusername
+bin/mongo --host db03 --port 27011 --username myusername --password '12345678' --authenticationDatabase inventory
+```
+
 Refer :
 
 - [MongoDB Add Users](https://docs.mongodb.com/manual/tutorial/create-users)
