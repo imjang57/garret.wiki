@@ -78,27 +78,6 @@ Siri :
 - Secondary Click (Context menu) in Finder window > `Show View Options` > uncheck `Always open in icon view` or check `Always open in list view` > Click `Use as Defaults` Button
 - Secondary Click (Context menu) in Finder window > check `Show Library Folder` > Click `Use as Defaults` Button
 
-## Install Magnet
-
-- web site : http://magnet.crowdcafe.com
-
-My Key settings:
-
-- `Control + Option + h` : Left
-- `Control + Option + j` : Up
-- `Control + Option + k` : Down
-- `Control + Option + l` : Right
-- `Control + Option + u` : Top Left
-- `Control + Option + i` : Top Right
-- `Control + Option + m` : Bottom Left
-- `Control + Option + ,` : Bottom Right
-- `Control + Option + y` : Left Two Third
-- `Control + Option + o` : Right Two Third
-- `Control + Option + c` : Cender
-- `Control + Option + Enter` : Maximize
-- `Control + Option + Delete` : Restore
-- Disable others
-
 ## Install Xcode Command Line Tools
 
 Xcode를 설치해야 gcc 등의 개발 도구를 사용할 수 있다. Xcode 전체를 설치할 필요가 없다면 Xcode Command Line Tools만 따로 설치할 수도 있다.
@@ -126,11 +105,32 @@ Homebrew는 Mac에서 패키지 설치와 관리를 쉽게 해주는 도구이�
 
 ```bash
 $ brew install git neovim python3 fzf node wget httpie
-$ brew cask install iterm2 google-chrome slack docker postman iina freemind
-$ brew cask install sublime-text visual-studio-code java
+$ brew cask install spectacle iterm2 firefox google-chrome slack docker postman iina freemind
+$ brew cask install java visual-studio-code
 $ brew install maven gradle plantuml
 $ brew cask install intellij-idea-ce android-studio
 ```
+
+## Spectacle Mac OS Window Manager settings
+
+- web site : https://www.spectacleapp.com
+- Github : https://github.com/eczarny/spectacle
+
+My Key settings:
+
+- `Control + Option + Command + Enter` : Fullscreen
+- `Control + Option + Command + c` : Cender
+- `Control + Option + Command + h` : Left Half
+- `Control + Option + Command + j` : Top Half
+- `Control + Option + Command + k` : Bottom Half
+- `Control + Option + Command + l` : Right Half
+- `Control + Option + Command + u` : Upper Left
+- `Control + Option + Command + i` : Upper Right
+- `Control + Option + Command + m` : Lower Left
+- `Control + Option + Command + ,` : Lower Right
+- `Control + Option + Command + Right Arrow` : Next Display
+- `Control + Option + Command + Left Arrow` : Previous Display
+- Disable others
 
 ## 맥북 터치바 모델일 경우
 
