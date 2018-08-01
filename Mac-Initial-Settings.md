@@ -95,6 +95,15 @@ Xcode를 설치해야 gcc 등의 개발 도구를 사용할 수 있다. Xcode �
 
 Homebrew는 Mac에서 패키지 설치와 관리를 쉽게 해주는 도구이다. 다양한 개발 도구들을 쉽게 구성할 수 있다.
 
+- 다양한 프로그램 패키지들을 자동으로 매우 쉽게 설치/삭제/업그레이드 할 수 있다.
+- 자동으로 의존성 관리를 해준다.
+- 버전 별로 설치하여 사용할 수 있다.
+- 패키지와 관련된 파일들을 특정한 위치 (default prefix : `/usr/local/Cellar`) 아래에 모두 설치하여 관리가 쉽고 설정이 꼬이는 경우가 적다.
+- 필요한 경우 formula(Homebrew 에서 하나의 패키지를 나타내는 단위)를 직접 작성하여 추가할 수 있다.
+- Git 과 Ruby 만 설치되어 있으면 동작한다.
+
+Homebrew 설치 :
+
 ```
 > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
 > brew help
