@@ -142,6 +142,56 @@ My Key settings:
 - `Control + Option + Command + Left Arrow` : Previous Display
 - Disable others
 
+## Make python3 as default instead system pre-installed python2
+
+Homebrew Formula info for python package :
+
+```
+youngho$ brew info python
+python: stable 3.7.0 (bottled), HEAD
+Interpreted, interactive, object-oriented programming language
+https://www.python.org/
+/usr/local/Cellar/python/3.7.0 (4,804 files, 102.4MB) *
+  Poured from bottle on 2018-08-01 at 20:06:14
+From: https://github.com/Homebrew/homebrew-core/blob/master/Formula/python.rb
+==> Dependencies
+Build: pkg-config ✘, sphinx-doc ✘
+Required: gdbm ✔, openssl ✔, readline ✔, sqlite ✔, xz ✔
+Optional: tcl-tk ✘
+==> Options
+--with-tcl-tk
+	Use Homebrew's Tk instead of macOS Tk (has optional Cocoa and threads support)
+--HEAD
+	Install HEAD version
+==> Caveats
+Python has been installed as
+  /usr/local/bin/python3
+
+Unversioned symlinks `python`, `python-config`, `pip` etc. pointing to
+`python3`, `python3-config`, `pip3` etc., respectively, have been installed into
+  /usr/local/opt/python/libexec/bin
+
+If you need Homebrew's Python 2.7 run
+  brew install python@2
+
+Pip, setuptools, and wheel have been installed. To update them run
+  pip3 install --upgrade pip setuptools wheel
+
+You can install Python packages with
+  pip3 install <package>
+They will install into the site-package directory
+  /usr/local/lib/python3.7/site-packages
+
+See: https://docs.brew.sh/Homebrew-and-Python
+```
+
+Add belows to `~/.bash_profile` file :
+
+```
+PYTHON_BIN_DIR_PATH=/usr/local/opt/python/libexec/bin
+export PATH=${PYTHON_BIN_DIR_PATH}:${PATH}
+```
+
 ## 맥북 터치바 모델일 경우
 
 - `System Preferences` - `Keyboard` > `Shortcuts` > `Function Keys` > `iTerm.app` 및 `Sublime Text.app` 등 추가
