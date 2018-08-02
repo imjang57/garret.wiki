@@ -192,6 +192,22 @@ PYTHON_BIN_DIR_PATH=/usr/local/opt/python/libexec/bin
 export PATH=${PYTHON_BIN_DIR_PATH}:${PATH}
 ```
 
+## Java Settings
+
+Find Java Home directory :
+
+```
+$ /System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java_home
+/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home
+```
+
+Add belows to `.bash_profile` file :
+
+```
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home
+export PATH=${JAVA_HOME}/bin:${PATH}:${SCALA_HOME}/bin
+```
+
 ## 맥북 터치바 모델일 경우
 
 - `System Preferences` - `Keyboard` > `Shortcuts` > `Function Keys` > `iTerm.app` 및 `Sublime Text.app` 등 추가
