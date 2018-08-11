@@ -16,7 +16,7 @@ Process :
 
 Command :
 
-1. `git clone https://github.com/myname/frk_project.git
+1. `git clone https://github.com/myname/frk_project.git`
 2. `cd frk_project`
 3. `git remote add upstream https://github.com/yourname/org_project.git`
 4. `git remote -v`
