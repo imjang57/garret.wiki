@@ -33,6 +33,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Git
 
 - [[Git configuration]]
+- [[Sync a github forked repository from original repository]]
 
 ## Mac
 
