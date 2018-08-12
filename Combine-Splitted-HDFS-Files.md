@@ -1,7 +1,9 @@
 Using Spark :
 
 ```scala
-sc.textFile("hdfs://<namenode>/<path-to-input-directory>/part*).coalesce(1).saveAsTextFile("hdfs://<namenode>/<path-to-output-directory>)
+sc.textFile("hdfs://<namenode>/<path-to-input-directory>/part*)
+    .coalesce(1)
+    .saveAsTextFile("hdfs://<namenode>/<path-to-output-directory>)
 ```
 
 
