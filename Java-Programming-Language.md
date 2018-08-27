@@ -39,6 +39,7 @@
 - [[Javadoc]]
 - [[Java Enum Example]]
 - [[Custom Exception Example]]
+- [[Serialization and Deserialization]]
 
 # Advanced
 
