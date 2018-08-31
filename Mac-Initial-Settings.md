@@ -73,6 +73,7 @@ Siri :
 
 - `General` > `New Finder windows show` : your home directory
 - `Advanced` > `Show all filename extensions` : Enable
+- `Advanced` > When performing a search : select `Search the Current Folder`
 - `Sidebar` > `Favorites` > check your home directory and others you want to add sidebar
 - Secondary Click (Context menu) in Finder window > `Show View Options` > `Sort By` > select `Snap to Grid` > Click `Use as Defaults` Button
 - Secondary Click (Context menu) in Finder window > `Show View Options` > uncheck `Always open in icon view` or check `Always open in list view` > Click `Use as Defaults` Button
