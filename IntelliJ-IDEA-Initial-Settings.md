@@ -67,9 +67,11 @@ Advanced Editing
 - Surround with : `CMD + Option + T`
 - Comment / Uncomment with Line Comment : `CMD + /`
 - Comment / Uncomment with Block Comment : `CMD + Option + /`
-- Split Vertically : `OPT + V` (customized)
-- Unsplit : `OPT + Shift + V` (customized)
-- Goto Next Splitter : `OPT + B` (customized)
+- Split Vertically : `OPT + S` (customized)
+- Split Vertically and Move Right : `OPT + A` (customized)
+- Unsplit : `OPT + Shift + S` (customized)
+- Goto Next Splitter : `OPT + W` (customized)
+- Goto Previous Splitter : `OPT + Q` (customized)
 - Context info : `Ctrl + Shift + Q`
 - Smart line join : `Ctrl + Shift + J`
 - Smart new line : `Shift + Enter`, `CMD + Option + Enter`
