@@ -114,7 +114,7 @@ Homebrew 설치 :
 
 ```bash
 $ brew install git neovim python3 fzf node wget httpie
-$ brew cask install spectacle iterm2 firefox google-chrome docker go2shell
+$ brew cask install spectacle iterm2 firefox google-chrome docker termhere
 $ brew cask install slack postman iina freemind
 $ brew cask install java visual-studio-code
 $ brew install maven gradle plantuml
