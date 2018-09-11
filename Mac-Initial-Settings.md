@@ -133,7 +133,7 @@ Install java-related modules :
 $ brew cask install java homebrew/cask-versions/java8 jenv
 $ brew install maven gradle plantuml
 $ brew cask install intellij-idea-ce
-$ brew 
+$ brew install scala@2.11 apache-spark
 ```
 
 ## Spectacle Mac OS Window Manager settings
