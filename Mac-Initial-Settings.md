@@ -25,7 +25,7 @@ Bluetooth :
 Keyboard :
 
 - `Keyboard` > `Text` : disable all automatic and smart options
-- `Keyboard` > `Keyboard` : check `Use F1, F2, etc. keys as standard function keys`
+- `Keyboard` > `Keyboard` : check `Use F1, F2, etc. keys as standard function keys` (only for non-touch-bar model macbook)
 
 Trackpad :
 
@@ -50,7 +50,7 @@ Screen Saver :
 
 Evergy Saver :
 
-- `Evergy Saver` : check `Prevent computer from sleeping automatically when the display is off`
+- `Evergy Saver` > `Power Adapter` > check `Prevent computer from sleeping automatically when the display is off`
 
 Sound :
 
@@ -75,9 +75,10 @@ Siri :
 - `Advanced` > `Show all filename extensions` : Enable
 - `Advanced` > When performing a search : select `Search the Current Folder`
 - `Sidebar` > `Favorites` > check your home directory and others you want to add sidebar
-- Secondary Click (Context menu) in Finder window > `Show View Options` > `Sort By` > select `Snap to Grid` > Click `Use as Defaults` Button
-- Secondary Click (Context menu) in Finder window > `Show View Options` > uncheck `Always open in icon view` or check `Always open in list view` > Click `Use as Defaults` Button
-- Secondary Click (Context menu) in Finder window > check `Show Library Folder` > Click `Use as Defaults` Button
+- `Tags` > uncheck all tags
+- Menu > `View` > `as List` > Secondary Click (Context menu) in Finder window > Click `Use as Defaults` Button
+- Secondary Click (Context menu) in Finder window > `Show View Options` > check `Calculate all sizes` > Click `Use as Defaults` Button
+- Secondary Click (Context menu) in Finder window > `Show View Options` > check `Show Library Folder` > Click `Use as Defaults` Button
 
 ## Install Xcode Command Line Tools
 
@@ -111,15 +112,28 @@ Homebrew 설치 :
 > brew cask
 ```
 
+Homebrew update and cleanup :
+
+```
+> brew update && brew upgrade brew-cask && brew cleanup && brew cask cleanup
+```
+
 ## Install packages
 
-```bash
-$ brew install git neovim python3 fzf node wget httpie
-$ brew cask install spectacle iterm2 firefox google-chrome docker termhere
-$ brew cask install slack postman iina freemind
-$ brew cask install java visual-studio-code
+Install basic modules :
+
+```
+$ brew install git neovim python3 fzf wget httpie node
+$ brew cask install spectacle iina iterm2 google-chrome visual-studio-code
+$ brew cask install docker slack postman termhere freemind
+```
+
+Install java-related modules :
+```
+$ brew cask install java homebrew/cask-versions/java8 jenv
 $ brew install maven gradle plantuml
-$ brew cask install intellij-idea-ce android-studio
+$ brew cask install intellij-idea-ce
+$ brew 
 ```
 
 ## Spectacle Mac OS Window Manager settings
@@ -130,7 +144,7 @@ $ brew cask install intellij-idea-ce android-studio
 My Key settings:
 
 - `Control + Option + Command + Enter` : Fullscreen
-- `Control + Option + Command + c` : Cender
+- `Control + Option + Command + c` : Center
 - `Control + Option + Command + h` : Left Half
 - `Control + Option + Command + j` : Top Half
 - `Control + Option + Command + k` : Bottom Half
@@ -209,6 +223,38 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Hom
 export PATH=${JAVA_HOME}/bin:${PATH}:${SCALA_HOME}/bin
 ```
 
+## jenv Settings
+
+- web site : https://www.jenv.be/
+
+Add below to `~/.bash_profile` file to initialize `jenv` :
+
+```bash
+if which jenv > /dev/null; then eval "$(jenv init -)"; fi
+```
+
+Run belows to add java versions to jenv :
+
+```
+$ jenv add /Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home/
+oracle64-1.8.0.181 added
+1.8.0.181 added
+1.8 added
+$ jenv add /Library/Java/JavaVirtualMachines/jdk-10.0.2.jdk/Contents/Home/
+oracle64-10.0.2 added
+10.0.2 added
+10.0 added
+$ jenv versions
+* system (set by /Users/youngho/.jenv/version)
+  1.8
+  1.8.0.181
+  10.0
+  10.0.2
+  oracle64-1.8.0.181
+  oracle64-10.0.2
+$ jenv global oracle64-1.8.0.181
+```
+
 ## 맥북 터치바 모델일 경우
 
-- `System Preferences` - `Keyboard` > `Shortcuts` > `Function Keys` > `iTerm.app` 및 `Sublime Text.app` 등 추가
+- `System Preferences` - `Keyboard` > `Shortcuts` > `Function Keys` > `iTerm.app`, `Visual Studio Code.app`, `IntelliJ IDEA CE.app` 등 추가
