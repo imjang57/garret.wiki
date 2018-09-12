@@ -123,7 +123,7 @@ Homebrew update and cleanup :
 Install basic modules :
 
 ```
-$ brew install git neovim python3 fzf wget httpie node
+$ brew install git vim python3 fzf wget httpie node
 $ brew cask install spectacle iina iterm2 google-chrome visual-studio-code
 $ brew cask install docker slack postman termhere freemind
 ```
