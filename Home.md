@@ -50,6 +50,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Tmux Configuration]]
 - [[Cron]]
 - [[Dnsmasq]]
+- [[Linux Capabilities]]
 
 ## Tools
 
