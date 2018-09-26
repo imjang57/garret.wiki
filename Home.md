@@ -49,6 +49,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[SSH enter password automatically using sshpass]]
 - [[Tmux Configuration]]
 - [[Cron]]
+- [[Dnsmasq]]
 
 ## Tools
 
