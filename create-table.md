@@ -10,7 +10,7 @@ CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS] [db_name.]table_name
 
 Basic Example :
 
-```hive
+```sql
 CREATE TABLE IF NOT EXISTS mydb.employee (
     eid int,
     name String,
