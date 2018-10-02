@@ -8,3 +8,4 @@
 - [[hive array data type collect_set and concat_ws with group by]]
 - [[hive random]]
 - [[hive random sampling]]
+- [[hive date function]]
