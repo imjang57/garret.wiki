@@ -1,4 +1,4 @@
-syntax :
+Create Table Syntax :
 
 ```
 CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS] [db_name.]table_name
@@ -8,9 +8,9 @@ CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS] [db_name.]table_name
 [STORED AS file_format];
 ```
 
-Basic Example :
+Example :
 
-```hql
+```
 CREATE TABLE IF NOT EXISTS mydb.employee (
     eid int,
     name String,
@@ -24,4 +24,39 @@ FIELDS TERMINATED BY '\t'
 LINES TERMINATED BY '\n'
 STORED AS TEXTFILE;
 LOCATION '/user/myhome/mytables/employee';
+```
+
+----------------------------------------------------
+
+Load Data Syntax :
+
+```
+LOAD DATA [LOCAL] INPATH 'filepath' [OVERWRITE] INTO TABLE [db_name.]tablename 
+[PARTITION (partcol1=val1, partcol2=val2 ...)];
+```
+
+Example :
+
+```
+LOAD DATA LOCAL INPATH '/home/user/sample.txt'
+OVERWRITE INTO TABLE mydb.employee;
+```
+
+----------------------------------------------------
+
+Create Table using external csv file example :
+
+```
+CREATE EXTERNAL TABLE IF NOT EXISTS mydb.employee (
+    eid int,
+    name String,
+    salary String,
+    destination String
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+LINES TERMINATED BY '\n'
+STORED AS TEXTFILE
+LOCATION '/user/myhome/mytables/employee'
+TBLPROPERTIES ("skip.header.line.count"="1");
 ```
