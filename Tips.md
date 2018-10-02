@@ -6,4 +6,5 @@
 - [[hive random ordering]]
 - [[hive lateral view with explode and posexplode]]
 - [[hive array data type collect_set and concat_ws with group by]]
+- [[hive random]]
 - [[hive random sampling]]
