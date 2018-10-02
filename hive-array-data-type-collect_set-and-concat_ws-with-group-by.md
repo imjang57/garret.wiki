@@ -62,7 +62,7 @@ from (
 group by a
 ```
 
-# 참고
+References :
 
 - UDF : https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF#LanguageManualUDF-Built-inAggregateFunctions(UDAF)
 - Hive Data Types : https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Types
