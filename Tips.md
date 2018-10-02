@@ -1,0 +1,3 @@
+# Hive Tips
+
+- [[create table]]
