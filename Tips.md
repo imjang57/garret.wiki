@@ -2,6 +2,7 @@
 
 - [[hive create table]]
 - [[hive partition]]
+- [[hive temporary table]]
 - [[hive rank]]
 - [[hive row_number]]
 - [[hive random ordering]]
