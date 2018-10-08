@@ -1,6 +1,6 @@
 # Hive Tips
 
-- [[create table]]
+- [[hive create table]]
 - [[hive partition]]
 - [[hive rank]]
 - [[hive row_number]]
