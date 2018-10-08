@@ -11,3 +11,7 @@
 - [[hive random]]
 - [[hive random sampling]]
 - [[hive date function]]
+
+# HDFS Tips
+
+- [[Hadoop HDFS file merge]]
