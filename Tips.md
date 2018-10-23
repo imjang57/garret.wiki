@@ -11,6 +11,7 @@
 - [[hive random]]
 - [[hive random sampling]]
 - [[hive date function]]
+- [[hive case-when-then-else-end clause]]
 
 # HDFS Tips
 
