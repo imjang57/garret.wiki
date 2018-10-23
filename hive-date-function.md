@@ -67,11 +67,19 @@ select dtime, split(dtime, " ")[1] as time, concat(date_sub(dtime, 1), " ", spli
 from (SELECT from_unixtime(unix_timestamp()) as dtime) as tb_dtime
 ```
 
-요일 계산(Monday : 1, Tuesday : 2, Wednesday : 3, Thursday : 4, Friday : 5, Saturday : 6, Sunday : 7) :
+요일 계산 :
 
 ```
 select from_unixtime(unix_timestamp(current_date()),'u')
 ```
+
+- Monday : 1
+- Tuesday : 2
+- Wednesday : 3
+- Thursday : 4
+- Friday : 5
+- Saturday : 6
+- Sunday : 7
 
 References :
 
