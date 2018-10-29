@@ -45,7 +45,7 @@ Remember that you are changing system setting (in this case, just for the user y
 Prefix and Meanings :
 
 | Prefix | Meaning
-+--------+---------
+|--------|---------
 | ~      | Option key
 | $      | Shift key
 | ^      | Control key
@@ -64,7 +64,7 @@ Problems :
 Some standard function keys and their code designated by the Cocoa Text System :
 
 | Key                     | Code
-+-------------------------+----------
+|-------------------------|----------
 | Esc                     | `\U001B`
 | Backspace/delete        | `\U007F`
 | Tab                     | `\U0009`
