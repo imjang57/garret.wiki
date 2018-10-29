@@ -39,6 +39,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 - [[Mac Initial Settings]]
 - [[Show hidden files in Mac Finder]]
+- [[Mac OS change default key bindings]]
 
 ## IDEA
 
