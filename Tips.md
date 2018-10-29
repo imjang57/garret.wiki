@@ -1,4 +1,4 @@
-# Hive Tips
+# Hive
 
 - [[hive create table]]
 - [[hive partition]]
@@ -13,6 +13,10 @@
 - [[hive date function]]
 - [[hive case-when-then-else-end clause]]
 
-# HDFS Tips
+# HDFS
 
 - [[Hadoop HDFS file merge]]
+
+# YARN
+
+- [[change active resource manager]]
