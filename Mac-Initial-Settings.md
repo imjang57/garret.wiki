@@ -69,6 +69,11 @@ Siri :
 
 - `Siri` > uncheck `Enable Ask Siri`
 
+Date and Time :
+
+- `Date & Time` > `Clock` > `Time options` > check `Digital`, `Display the time with second`, `Use a 24-hour clock`
+- `Date & Time` > `Clock` > `Date options` > check `Show the day of the week`, `Show date`
+
 ## Finder Preferences
 
 - `General` > `New Finder windows show` : your home directory
