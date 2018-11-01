@@ -52,6 +52,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Cron]]
 - [[Dnsmasq]]
 - [[Linux Capabilities]]
+- [[linux date command]]
 
 ## Tools
 
