@@ -1,4 +1,4 @@
-create new cron job :
+edit cron job :
 
 ```
 > crontab -e
