@@ -50,3 +50,9 @@ crontab backup :
 ```
 > crontab -l > /home/bak/crontab_bak.txt
 ```
+
+crontab log :
+
+```
+> tail -n 100 /var/log/cron
+```
