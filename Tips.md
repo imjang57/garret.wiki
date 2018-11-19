@@ -12,6 +12,7 @@
 - [[hive random sampling]]
 - [[hive date function]]
 - [[hive case-when-then-else-end clause]]
+- [[hive export and import]]
 
 # HDFS
 
