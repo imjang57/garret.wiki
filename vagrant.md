@@ -113,6 +113,19 @@ VM 이 생성되면 기본적으로 `root` 와 `vagrant` 라는 계정이 존재
 
 VM 에 `vagrant ssh` 명령으로 접속하면 기본적으로 `vagrant` 계정으로 접속된다. `root` 계정으로 SSH 접속하려면 위의 `Vagrantfile` 에서 정의한 IP 를 사용하여 접속해야 한다. 즉, `ssh root@192.168.50.10` 과 같이 ssh client 를 실행하여 접속할 수 있다.
 
+자주 사용되는 설정 :
+
+- `config.vm.boot_timeout`
+- `config.vm.box`
+- `config.vm.box_check_update`
+- `config.vm.box_url`
+- `config.vm.box_version`
+- `config.vm.hostname`
+- `config.vm.network`
+- `config.vm.provider`
+- `config.vm.provision`
+- `config.vm.synced_folder`
+
 ## Useful commands
 
 - `vagrant box add`
