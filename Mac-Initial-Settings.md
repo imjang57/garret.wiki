@@ -141,6 +141,12 @@ $ brew cask install intellij-idea-ce
 $ brew install scala@2.11 apache-spark
 ```
 
+sshpass 설치 ([[SSH enter password automatically using sshpass]] 참고) :
+
+```
+$ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
+```
+
 ## Spectacle Mac OS Window Manager settings
 
 - web site : https://www.spectacleapp.com
