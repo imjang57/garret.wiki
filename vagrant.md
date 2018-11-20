@@ -93,6 +93,7 @@ Vagrant.configure("2") do |config|
     node.vm.hostname = "namenode"
     node.vm.network "private_network", ip: "192.168.50.10"
     node.vm.synced_folder "/Users/youngho/vagrant/synced_folder", "/synced_folder", automount: true
+    node.disksize.size = "40GB"
     node.vm.provider "virtualbox" do |vb|
       vb.memory = 4096
       vb.cpus = 2
@@ -102,6 +103,7 @@ Vagrant.configure("2") do |config|
   config.vm.define "datanode1" do |node|
     node.vm.hostname = "datanode1"
     node.vm.network "private_network", ip: "192.168.50.11"
+    node.disksize.size = "50GB"
     node.vm.provider "virtualbox" do |vb|
       vb.memory = 8192
       vb.cpus = 2
@@ -111,6 +113,7 @@ Vagrant.configure("2") do |config|
   config.vm.define "datanode2" do |node|
     node.vm.hostname = "datanode2"
     node.vm.network "private_network", ip: "192.168.50.12"
+    node.disksize.size = "50GB"
     node.vm.provider "virtualbox" do |vb|
       vb.memory = 8192
       vb.cpus = 2
