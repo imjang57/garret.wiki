@@ -54,7 +54,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Linux Capabilities]]
 - [[linux date command]]
 - [[linux crontab]]
-- [[linux timezone setting]]
+
 ## Tools
 
 - [[fzf]]
