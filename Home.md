@@ -61,3 +61,4 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[fzf]]
 - [[httpie-command-line-http-client]]
 - [[putty]]
+- [[vagrant]]
