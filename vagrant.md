@@ -12,12 +12,22 @@ Vagrant is a tool for building and managing virtual machine environments in a si
 brew cask install virtualbox virtualbox-extension-pack
 brew cask install vagrant
 vagrant plugin install vagrant-vbguest
+vagrant plugin install vagrant-disksize
 ```
 
-vagrant-vbguest plugin 은 virtualbox 를 provider 로 사용할 떄 synced_folder 를 설정하면 아래와 같은 에러를 발생시키기 때문에 필요하다.
+[vagrant-vbguest plugin](https://github.com/dotless-de/vagrant-vbguest) 은 virtualbox 를 provider 로 사용할 떄 synced_folder 를 설정하면 아래와 같은 에러를 발생시키기 때문에 필요하다.
 
 ```
 mount: unknown filesystem type ‘vboxsf’
+```
+
+[vagrant-disksize plugin](https://github.com/sprotheroe/vagrant-disksize) 은 disk size 를 변경하기 위해 필요하다. vagrant 자체에서는 disk size 를 위한 설정이 없는데 이 플러그인을 통해 disk size 를 변경할 수 있다. 아래와 같이 `Vagrantfile` 에 추가하면 된다.
+
+```ruby
+Vagrant.configure('2') do |config|
+  config.vm.box = 'ubuntu/xenial64'
+  config.disksize.size = '50GB'
+end
 ```
 
 # Deploy VM
