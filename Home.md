@@ -62,3 +62,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[httpie-command-line-http-client]]
 - [[putty]]
 - [[vagrant]]
+
+## Chrome
+
+- [[chrome export and import passwords]]
