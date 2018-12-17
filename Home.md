@@ -26,6 +26,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Scala
 
 - [[SBT Basic]]
+- [[Simple code to parse arguments]]
 
 ## Bash
 
