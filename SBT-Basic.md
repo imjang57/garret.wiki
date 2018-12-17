@@ -41,11 +41,14 @@ Common Comamnds for SBT Tasks :
 * `console` : Starts the Scala interpreter with a classpath including the compiled sources and all dependencies. To return to sbt, type `:quit`, `Ctrl+D` (Unix), or `Ctrl+Z` (Windows).
 * `run <arguments>` : Runs the main class for the project in the same virtual machine as sbt.
 * `package` : Creates a jar file containing the files in `src/main/resources` and the classes compiled from `src/main/scala` and `src/main/java`.
-* `help <command>` : Displays detailed help for the specified command. If no command is provided, displays brief descriptions of all commands.
-* `reload` : Reloads the build definition (`build.sbt`, `project/*.scala`, `project/*.sbt` files). Needed if you change the build definition.
 
 Useful commands :
 
+* `help` : Displays this help message or prints detailed help on requested commands (run 'help <command>').
+* `projects` : Lists the names of available projects or temporarily adds/removes extra builds to the session.
+* `project` : Displays the current project or changes to the provided `project`.
+* `tasks` : Lists the tasks defined for the current project.
+* `reload` : Reloads the build definition (`build.sbt`, `project/*.scala`, `project/*.sbt` files). Needed if you change the build definition.
 * `!` : Show history command help.
 * `!!` : Execute the previous command again.
 * `!:` : Show all previous commands.
