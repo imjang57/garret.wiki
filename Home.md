@@ -53,6 +53,8 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 ## Linux
 
 - [[SSH enter password automatically using sshpass]]
+- [[SSH Warning-REMOTE HOST IDENTIFICATION HAS CHANGED]]
+- [[Linux Shell login time out]]
 - [[Tmux Configuration]]
 - [[Cron]]
 - [[Dnsmasq]]
