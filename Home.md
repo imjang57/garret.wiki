@@ -62,6 +62,7 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[linux date command]]
 - [[linux crontab]]
 - [[linux timezone setting]]
+- [[relative path vs absolute path vs canonical path]]
 
 ## Tools
 
