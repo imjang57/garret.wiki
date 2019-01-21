@@ -157,3 +157,12 @@ VCS / Local History:
 - Update project from VCS : `CMD + T`
 - Push commits : `CMD + Shift + K`
 - VCS quick popup : `Ctrl V`
+
+# IntelliJ Scala Setting
+
+Code Style :
+
+1. Open `Preferences`
+2. Go to sidebar menu `Editor` > `Code Style` > `Scala`
+3. Go to `Wrapping and Braces` tap
+4. `Method declaration parameters` > uncheck `Align when multiline` and check `Use normal indent for parameters`
