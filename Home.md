@@ -54,6 +54,8 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 - [[SSH enter password automatically using sshpass]]
 - [[SSH Warning-REMOTE HOST IDENTIFICATION HAS CHANGED]]
+- [[SSH add private key]]
+- [[SSH Auth Forwarding]]
 - [[Linux Shell login time out]]
 - [[Tmux Configuration]]
 - [[Cron]]
