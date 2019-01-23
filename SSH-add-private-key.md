@@ -1,5 +1,11 @@
-SSH Key 추가 등록 :
+SSH Key 등록 :
 
 ```
-localhost$ ssh-add [pem file path]
+ssh-add [pem file path]
+```
+
+저장된 암호를 모두 삭제 :
+
+```
+ssh-add -D
 ```
