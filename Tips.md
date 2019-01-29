@@ -21,3 +21,7 @@
 # YARN
 
 - [[change active resource manager]]
+
+# Spark
+
+- [[spark-submit and spark-sql]]
