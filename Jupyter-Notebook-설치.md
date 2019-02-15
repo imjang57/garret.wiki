@@ -18,6 +18,7 @@ Modify `jupyter_notebook_config.py` :
 ```python
 c.NotebookApp.notebook_dir = '/home/youngho/notebook-data'
 c.NotebookApp.port = 1905
+c.NotebookApp.ip = '0.0.0.0'
 ```
 
 Run Jupyter Notebook :
