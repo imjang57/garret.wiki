@@ -33,3 +33,5 @@ RuntimeWarning: Enable tracemalloc to get the object allocation traceback
 pip uninstall tornado
 pip install tornado===5.1.1
 ```
+
+참고 URL: https://github.com/jupyter/notebook/issues/4437
