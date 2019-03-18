@@ -10,6 +10,7 @@
 - [[hive array data type collect_set and concat_ws with group by]]
 - [[hive random]]
 - [[hive random sampling]]
+- [[hive sorting]]
 - [[hive date function]]
 - [[hive case-when-then-else-end clause]]
 - [[hive export and import]]
