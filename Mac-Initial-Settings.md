@@ -130,7 +130,7 @@ Install basic modules :
 ```
 $ brew install git vim python3 fzf wget httpie node
 $ brew cask install spectacle iina iterm2 google-chrome visual-studio-code
-$ brew cask install docker slack postman termhere freemind appcleaner
+$ brew cask install docker slack postman termhere freemind appcleaner coconutbattery
 ```
 
 Install java-related modules :
