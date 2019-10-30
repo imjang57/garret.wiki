@@ -13,22 +13,6 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 - [[PIP configuration]]
 
-## Java
-
-- [[Java Programming Language]]
-- [[Apache Maven Basic]]
-- [[Apache Maven POM file example and plugins]]
-- [[Apache Maven Multi-project POM file example]]
-- [[Apache Maven Spark Scala POM file example]]
-- [[Apache Maven Tips]]
-- [[Gradle]]
-- [[Java useful libraries]]
-
-## Scala
-
-- [[SBT Basic]]
-- [[Simple code to parse arguments]]
-
 ## Bash
 
 - [[Bash Keyboard Shortcuts]]
