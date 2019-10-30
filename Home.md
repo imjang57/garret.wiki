@@ -16,15 +16,6 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Bash script for Pattern Match in file]]
 - [[Bash script to prompt user with yes or no]]
 
-## Git
-
-- [[Git configuration]]
-- [[Sync a github forked repository from original repository]]
-
-## IDEA
-
-- [[IntelliJ IDEA Initial Settings]]
-
 ## Linux
 
 - [[SSH enter password automatically using sshpass]]
