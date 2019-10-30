@@ -9,10 +9,6 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[Jupyter Notebook 과 virtualenv 같이 활용하기]]
 - [[Jupyter Notebook Troubleshooting]]
 
-## Python
-
-- [[PIP configuration]]
-
 ## Bash
 
 - [[Bash Keyboard Shortcuts]]
@@ -24,12 +20,6 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 
 - [[Git configuration]]
 - [[Sync a github forked repository from original repository]]
-
-## Mac
-
-- [[Mac Initial Settings]]
-- [[Show hidden files in Mac Finder]]
-- [[Mac OS change default key bindings]]
 
 ## IDEA
 
@@ -51,14 +41,3 @@ This Wiki stores small snippets about what I learned, found, and experienced.
 - [[linux crontab]]
 - [[linux timezone setting]]
 - [[relative path vs absolute path vs canonical path]]
-
-## Tools
-
-- [[fzf]]
-- [[httpie-command-line-http-client]]
-- [[putty]]
-- [[vagrant]]
-
-## Chrome
-
-- [[chrome export and import passwords]]
